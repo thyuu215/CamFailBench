@@ -1,0 +1,151 @@
+split,prompt_id,prompt_text
+CamFailBench,NW001,"A quiet forest clearing surrounded by tall trees, ferns, fallen branches, and soft ground cover."
+CamFailBench,NW002,"A broad sandy beach with scattered shells, gentle waves, pale clouds, and an open horizon."
+CamFailBench,NW003,"A green meadow with wildflowers, uneven grass, distant hills, and a partly cloudy sky."
+CamFailBench,NW005,"A calm riverbank with reeds, smooth stones, exposed roots, and reflections on the water."
+CamFailBench,NW006,"A desert landscape with rolling sand dunes, wind-shaped ridges, and a clear blue sky."
+CamFailBench,NW007,"A snow-covered field with gentle drifts, scattered rocks, distant trees, and a pale winter sky."
+CamFailBench,NW008,"A rugged coastline with dark cliffs, foamy water, weathered rocks, and low clouds."
+CamFailBench,NW009,"A dense bamboo grove with narrow trunks, fallen leaves, patches of moss, and filtered sunlight."
+CamFailBench,NW010,"A quiet wetland with tall reeds, shallow water, muddy banks, and distant grassland."
+CamFailBench,NW011,"A waterfall basin surrounded by wet rocks, green plants, mist, and a shallow pool."
+CamFailBench,NW012,"An autumn forest floor covered with orange leaves, tree trunks, mossy stones, and thin branches."
+CamFailBench,NW013,"A pine-covered ridge with exposed rock, dry needles, distant mountains, and clear air."
+CamFailBench,NW014,"A volcanic plain with black gravel, hardened lava formations, sparse grass, and smoky clouds."
+CamFailBench,NW016,"A dry canyon floor with layered rock walls, scattered stones, hardy shrubs, and dusty ground."
+CamFailBench,NW017,"A tropical jungle path with broad leaves, tangled vines, damp soil, and shafts of sunlight."
+CamFailBench,NW018,"A lavender field with long rows of purple flowers, low hills, and a warm evening sky."
+CamFailBench,NW020,"A glacier valley with blue ice, broken snow, dark rock faces, and cloudy mountain peaks."
+CamFailBench,NW021,"A quiet orchard with irregular fruit trees, grass, fallen leaves, and soft afternoon light."
+CamFailBench,NW023,"A windswept grassland with tall dry grass, scattered bushes, rolling terrain, and dramatic clouds."
+CamFailBench,NW025,"A redwood forest with massive trunks, ferns, fallen logs, and diffuse light beneath the canopy."
+CamFailBench,NW027,"A field of sunflowers with dense stems, uneven rows, distant trees, and a bright summer sky."
+CamFailBench,NW028,"A rocky alpine lake surrounded by scree slopes, low shrubs, snow patches, and clear water."
+CamFailBench,NW029,"A mangrove shoreline with exposed roots, shallow water, dense green leaves, and muddy ground."
+CamFailBench,NW030,"A quiet hillside after rain with wet grass, scattered stones, low clouds, and small flowing streams."
+CamFailBench,SB001,"A single doctor standing in a hospital corridor with repeating doors, ceiling lights, and wall panels."
+CamFailBench,SB002,"A single receptionist standing beside a hotel lobby desk with columns, wall panels, and patterned flooring."
+CamFailBench,SB004,"A single barista standing beside a cafe counter with tiled walls, shelves, and pendant lights."
+CamFailBench,SB005,"A single scientist standing in a laboratory aisle with glass cabinets, benches, instruments, and ceiling panels."
+CamFailBench,SB006,"A single police officer standing in a courthouse lobby with stone columns, railings, and patterned flooring."
+CamFailBench,SB007,"A single museum visitor standing in a gallery corridor with framed displays, columns, and patterned flooring."
+CamFailBench,SB008,"A single store clerk standing in a retail aisle with orderly shelves, wall panels, and tiled flooring."
+CamFailBench,SB009,"A single office worker standing in a modern corridor with glass partitions, doors, and ceiling lights."
+CamFailBench,SB010,"A single waiter standing in an empty restaurant aisle with aligned tables, windows, and wall panels."
+CamFailBench,SB011,"A Dalmatian dog standing in a tiled veterinary clinic with cabinets, doors, and examination furniture."
+CamFailBench,SB013,"An orange tabby cat sitting on the floor of a bookshop with tall shelves, signs, and patterned tiles."
+CamFailBench,SB015,"A brown horse standing in an indoor riding arena with wooden rails, support beams, and wall panels."
+CamFailBench,SB016,"A city bus parked in a transit terminal with pillars, ceiling beams, signs, and lane markings."
+CamFailBench,SB017,"A delivery truck parked in a loading bay with warehouse doors, concrete pillars, and painted floor lines."
+CamFailBench,SB018,"A large boat resting beside a geometric stone quay with railings, steps, and waterfront buildings."
+CamFailBench,SB020,"A red car parked beneath a hotel entrance canopy with columns, tiled pavement, and glass doors."
+CamFailBench,SB021,"A large red fire hydrant standing beside a city sidewalk with brick facades, curbs, and street markings."
+CamFailBench,SB023,"A large stop sign standing at an empty suburban intersection with lane markings, sidewalks, and low buildings."
+CamFailBench,SB024,"A wooden bench placed in a tiled station atrium with columns, signs, and large windows."
+CamFailBench,SB026,"A refrigerator placed in a modern kitchen with cabinets, tiled walls, counters, and ceiling lights."
+CamFailBench,SB027,"A dining table placed at the center of a bright hall with wall panels, windows, and tiled flooring."
+CamFailBench,SB028,"A couch placed in a modern living room with bookshelves, windows, lamps, and patterned flooring."
+CamFailBench,SB029,"A neatly made bed placed in a hotel room with bedside tables, wall panels, curtains, and carpet."
+CamFailBench,SB030,"A large television displayed on a wall in a media room with shelves, cabinets, and geometric wall panels."
+CamFailBench,SI001,"A quiet modern kitchen with white cabinets, a tiled backsplash, a central island, and pendant lights."
+CamFailBench,SI002,"A narrow apartment hallway lined with wooden doors, framed prints, and a polished floor."
+CamFailBench,SI005,"A modern office conference room with a long table, glass walls, chairs, and ceiling panels."
+CamFailBench,SI006,"An elegant hotel lobby with a reception desk, marble columns, sofas, and geometric floor tiles."
+CamFailBench,SI007,"An empty subway platform with tiled walls, route signs, benches, and repeating ceiling lights."
+CamFailBench,SI008,"A university classroom with rows of desks, a whiteboard, large windows, and storage cabinets."
+CamFailBench,SI009,"An industrial workshop with metal workbenches, tool cabinets, exposed pipes, and safety markings."
+CamFailBench,SI010,"A clean hospital corridor with identical doors, handrails, wall signs, and ceiling lights."
+CamFailBench,SI013,"A refined restaurant dining room with evenly spaced tables, chairs, partitions, and hanging lights."
+CamFailBench,SI014,"A tidy living room with a sofa, wall shelves, large windows, a rug, and a low table."
+CamFailBench,SI015,"A calm bedroom with a neatly made bed, wardrobe, nightstands, curtains, and framed wall art."
+CamFailBench,SI016,"A bright laundry room with washing machines, storage cabinets, baskets, and patterned floor tiles."
+CamFailBench,SI017,"An artist's studio with easels, canvases, paint shelves, stools, and tall windows."
+CamFailBench,SI018,"A modern gym with weight racks, mirrors, exercise benches, and clear floor markings."
+CamFailBench,SI020,"An airport waiting lounge with gate signs, rows of seats, glass walls, and patterned carpet."
+CamFailBench,SI021,"A factory assembly floor with large machines, steel beams, safety lines, and overhead pipes."
+CamFailBench,SI022,"A greenhouse interior with long planter rows, glass panels, irrigation pipes, and narrow walkways."
+CamFailBench,SI023,"An underground parking garage with concrete pillars, numbered bays, painted lines, and ceiling pipes."
+CamFailBench,SI025,"An electronics store with display tables, wall shelves, product signs, and illuminated panels."
+CamFailBench,SI026,"A traditional tea house with wooden screens, low tables, cushions, lanterns, and carved beams."
+CamFailBench,SI027,"A science laboratory with long benches, glass cabinets, instruments, sinks, and storage drawers."
+CamFailBench,SI028,"An indoor swimming pool with lane lines, tiled walls, ladders, large windows, and ceiling beams."
+CamFailBench,SI029,"A warehouse aisle with tall storage racks, stacked pallets, labels, and repeating ceiling beams."
+CamFailBench,SI030,"A grand cathedral interior with stone columns, pointed arches, wooden pews, and stained-glass windows."
+CamFailBench,SO001,"An empty urban street with storefronts, crosswalks, lane markings, traffic lights, and brick facades."
+CamFailBench,SO002,"A modern public plaza with paving grids, benches, planters, and glass office facades."
+CamFailBench,SO003,"A university campus walkway bordered by brick buildings, lampposts, steps, and low walls."
+CamFailBench,SO004,"A railway station exterior with platforms, signs, tracks, metal canopies, and station buildings."
+CamFailBench,SO005,"A suspension bridge pedestrian path with cables, steel railings, support towers, and repeating panels."
+CamFailBench,SO006,"A residential courtyard surrounded by apartment facades, balconies, paved paths, and garden walls."
+CamFailBench,SO008,"An empty parking lot with painted bays, concrete curbs, lamp posts, signs, and a low perimeter wall."
+CamFailBench,SO009,"A construction site with scaffolding, temporary barriers, steel frames, concrete slabs, and warning signs."
+CamFailBench,SO010,"A waterfront promenade with metal railings, evenly spaced lamps, benches, paving stones, and nearby buildings."
+CamFailBench,SO011,"A stadium concourse with entrance gates, concrete supports, directional signs, and repeating barriers."
+CamFailBench,SO013,"An empty gas station with fuel pumps, a broad canopy, price signs, lane markings, and a small shop."
+CamFailBench,SO014,"A pedestrian overpass with long stairs, metal railings, support beams, and patterned anti-slip flooring."
+CamFailBench,SO015,"An industrial yard with stacked containers, exposed pipes, warehouse walls, fences, and concrete lanes."
+CamFailBench,SO016,"A stone castle courtyard with arched entrances, towers, stairways, carved walls, and flagstones."
+CamFailBench,SO018,"An empty outdoor market street with striped awnings, closed stalls, hanging signs, and stone pavement."
+CamFailBench,SO019,"A canal-side street with brick buildings, iron railings, arched bridges, windows, and cobbled pavement."
+CamFailBench,SO020,"A quiet suburban sidewalk with fences, driveways, lamp posts, mailboxes, and repeating house fronts."
+CamFailBench,SO021,"A temple courtyard with broad steps, red columns, carved railings, stone lanterns, and tiled roofs."
+CamFailBench,SO023,"A bus terminal with shelters, route signs, lane markings, barriers, and repeating platform columns."
+CamFailBench,SO025,"A concrete dam walkway with heavy railings, control buildings, warning signs, and repeating structural joints."
+CamFailBench,SO026,"A vineyard visitor terrace with wooden pergolas, stone walls, tiled paths, tables, and distant farm buildings."
+CamFailBench,SO027,"An airport apron seen through terminal windows, with painted ground markings, service gates, and boarding structures."
+CamFailBench,SO028,"A metro entrance plaza with glass canopies, escalators, stone paving, signs, and metal railings."
+CamFailBench,SO029,"A mountain road tunnel entrance with retaining walls, lane markings, warning signs, and concrete barriers."
+CamFailBench,SS001,A firefighter standing calmly on a plain light-gray studio floor against a smooth neutral wall.
+CamFailBench,SS003,A college student standing still on open sandy ground beneath a clear sky and distant horizon.
+CamFailBench,SS004,An athlete standing upright on a clean indoor track lane against a simple blurred background.
+CamFailBench,SS006,A teacher standing calmly on an empty wooden floor in front of a plain cream wall.
+CamFailBench,SS007,A brown bear standing alone on an open grassy patch with a distant soft tree line.
+CamFailBench,SS008,A zebra standing alone on flat dry ground beneath a clear sky and open horizon.
+CamFailBench,SS010,A giraffe standing alone on an open savanna with dry grass and a distant horizon.
+CamFailBench,SS012,A large elephant standing alone on flat sandy ground beneath a pale open sky.
+CamFailBench,SS013,A sheep standing alone on short green grass in a quiet open field.
+CamFailBench,SS014,A brown cow standing alone in a flat meadow with distant hills and open sky.
+CamFailBench,SS015,A large white bird standing alone on a smooth shoreline beneath a simple blue sky.
+CamFailBench,SS016,A city bus parked alone on a wide empty asphalt lot beneath a clear sky.
+CamFailBench,SS017,A passenger train parked alone on a straight open track with a simple distant background.
+CamFailBench,SS018,A passenger airplane parked alone on an empty airport apron beneath a clear sky.
+CamFailBench,SS019,A black motorcycle parked alone on clean concrete against a plain light-gray wall.
+CamFailBench,SS022,A large backpack placed alone on a clean beige floor against a plain wall.
+CamFailBench,SS023,An open umbrella placed alone on a smooth light-gray floor against a plain backdrop.
+CamFailBench,SS024,A large suitcase placed alone on a clean concrete floor against a plain neutral wall.
+CamFailBench,SS025,A white toilet placed alone against a plain light-gray tiled wall on a clean floor.
+CamFailBench,SS026,A microwave placed alone on a clean kitchen counter against a plain tiled wall.
+CamFailBench,SS027,A large teddy bear sitting alone on a clean rug against a plain wall.
+CamFailBench,SS028,An open laptop placed alone on a clean white table against a plain wall.
+CamFailBench,SS029,A large round wall clock displayed at the center of a plain light-colored wall in a quiet room.
+CamFailBench,SS030,A large soccer ball resting alone on a flat green field with a distant horizon.
+Dev240,NW004,"A rocky mountain valley with layered cliffs, loose stones, sparse shrubs, and distant peaks."
+Dev240,NW015,"A tranquil lakeshore with pebbles, low reeds, tree reflections, and distant wooded hills."
+Dev240,NW019,"A foggy moorland with rough grass, shallow pools, dark soil, and indistinct distant hills."
+Dev240,NW022,"A rocky river gorge with fast water, moss-covered stones, steep banks, and dense vegetation."
+Dev240,NW024,"A coastal marsh with shallow channels, salt-tolerant plants, muddy flats, and a hazy horizon."
+Dev240,NW026,"A shallow cave chamber with rough stone walls, mineral textures, scattered rocks, and dim natural light."
+Dev240,SB003,A child with a red backpack standing in an empty school corridor with repeating doors and ceiling lights.
+Dev240,SB012,"A black cat sitting on a desk in an office with shelves, windows, chairs, and ceiling panels."
+Dev240,SB014,"A small corgi standing on a tiled subway platform beside benches, signs, and repeating wall panels."
+Dev240,SB019,A white delivery van parked beside stacked containers and warehouse walls in an industrial yard.
+Dev240,SB022,"A ceramic vase displayed on a pedestal in a museum gallery with arches, benches, and framed artwork."
+Dev240,SB025,"A desk lamp placed on a laboratory bench surrounded by glass cabinets, instruments, and storage drawers."
+Dev240,SI003,"A spacious museum gallery with framed paintings, stone arches, benches, and patterned flooring."
+Dev240,SI004,"A long bookstore aisle with tall shelves, category signs, and neatly arranged books."
+Dev240,SI011,"A supermarket aisle with fully stocked shelves, price labels, overhead signs, and a tiled floor."
+Dev240,SI012,"A traditional library reading room with wooden tables, green lamps, tall bookshelves, and columns."
+Dev240,SI019,"An empty train carriage with repeating rows of seats, windows, luggage racks, and aisle lights."
+Dev240,SI024,"A theater auditorium with repeating rows of red seats, balconies, aisle lights, and stage curtains."
+Dev240,SO007,"A narrow old-town alley with stone walls, wooden doors, shop signs, balconies, and cobbled paving."
+Dev240,SO012,"A rooftop terrace with railings, ventilation units, tiled flooring, low walls, and a dense skyline."
+Dev240,SO017,"An amusement park entrance with ticket booths, decorative arches, fences, signs, and patterned paving."
+Dev240,SO022,"An empty marina dock with wooden piers, ropes, metal posts, railings, and waterfront buildings."
+Dev240,SO024,"A public park pavilion surrounded by paved paths, low fences, lamp posts, and geometric garden beds."
+Dev240,SO030,"A city intersection at night with illuminated facades, traffic lights, crosswalks, road markings, and reflective signs."
+Dev240,SS002,A woman in a blue coat standing fully visible on an empty concrete terrace beneath an open sky.
+Dev240,SS005,A dancer in a red outfit holding a relaxed pose on an empty white studio floor.
+Dev240,SS009,A white horse standing fully visible in a simple green pasture beneath a clear sky.
+Dev240,SS011,A red fox standing alert on a smooth patch of snow with a blurred pale background.
+Dev240,SS020,A small sailboat resting on calm open water beneath a clear sky.
+Dev240,SS021,A polished wooden chair placed alone in the center of a plain light-gray room.
