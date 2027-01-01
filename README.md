@@ -46,10 +46,13 @@ Each row selects one file for the chosen generator. Pass the corresponding promp
 ## Citation
 
 ```bibtex
-@misc{tang2026camdoctor,
-  title  = {{CamDoctor}: Benchmarking, Diagnosing, and Correcting
-            Failures in Camera-Controlled Video Generation},
-  author = {Tang, Haoyu and Wen, Lisheng and Zhang, Lei},
-  year   = {2026}
+@article{tang2026camdoctor,
+  title   = {{CamDoctor}: Benchmarking, Diagnosing, and Correcting
+             Failures in Camera-Controlled Video Generation},
+  author  = {Haoyu Tang and Lisheng Wen and Lei Zhang},
+  journal = {arXiv preprint arXiv:2612.48447},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.48447},
+  url     = {https://arxiv.org/abs/2612.48447}
 }
 ```
